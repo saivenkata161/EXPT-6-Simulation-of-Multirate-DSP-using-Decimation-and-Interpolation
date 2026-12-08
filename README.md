@@ -45,3 +45,4 @@ subplot(2,1,2); plot2d3(1:length(upsampling_x),upsampling_x); title('Upsampled S
 
 # RESULT: 
 Thus the Multirate-DSP-using-Decimation-and-Interpolation using python was performed and verified.
+
